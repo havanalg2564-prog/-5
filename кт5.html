@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 100px;
+           background-color: blue;
+           margin-left: 200px;
+           margin-top: 200px;
+           
+           animation: circle 3s ease-in-out infinite;
+           animation-direction: alternate;
+
+        }
+        @keyframes circle {
+            0% {
+                transform: scale(1) rotate(0deg);
+                background-color: aqua;
+            }
+            25% {
+                transform: scale(2) rotate(90deg);
+                background-color: rgb(0, 17, 255);
+            }
+            50% {
+                transform: scale(3) rotate(180deg);
+                background-color: rgb(0, 255, 34);
+            }
+            75% {
+                transform: scale(4) rotate(270deg);
+                background-color: rgb(255, 231, 16);
+            }
+            100% {
+                transform: scale(5) rotate(360deg);
+                background-color: rgb(0, 17, 255);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="circle">крутится</div>
+</body>
+</html>
